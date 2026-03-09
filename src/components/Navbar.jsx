@@ -1,4 +1,4 @@
-import logo from "../assets/logo.svg";
+import logo from "../assets/Logo.svg";
 import searchIcon from "../assets/search.svg";
 import userIcon from "../assets/user.svg";
 import cartIcon from "../assets/cart.svg";
