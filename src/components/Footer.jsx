@@ -1,4 +1,4 @@
-import logo from "../assets/logo.svg";
+import logo from "../assets/Logo.svg";
 
 import facebookIcon from "../assets/facebook.svg";
 import linkedinIcon from "../assets/linkedin.svg";
